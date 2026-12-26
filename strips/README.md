@@ -46,70 +46,70 @@ The figures or works that are chosen as tesserae cover or pave the plane or a su
 <a href="vr/Tessellation1.htm" target="_blank" title="3D model" class="fotoA"><img src="ar/1A.png" class="foto" alt="Rio de Janeiro sidewalk"></a>
  <br><b>description</b>: Rio de Janeiro sidewalk pattern
  <br><b>tessellation type</b>: rectangular
- <br><b>polyhedra</b>: great dodecahemicosacron, great dodecahemidodecacron, hexahemioctacron, small icosihemidodecacron, tetrahemihexacron, star great dodecahemicosacron, star hexahemioctacron, star tetrahemihexacron
+ <br><b>polyhedra</b>: great dodecahemicosacron, great dodecahemidodecacron, hexahemioctacron, small icosihemidodecacron, tetrahemihexacron, star great dodecahemicosacron, star hexahemioctacron, star tetrahemihexacron, great icosihemidodecacron
  <br>
 <hr>
 <h4>2. Curitiba sidewalk</h4>
 <a href="vr/Tessellation2.htm" target="_blank" title="3D model" class="fotoA"><img src="ar/2A.png" class="foto" alt="Curitiba sidewalk"></a>
  <br><b>description</b>: Curitiba sidewalk pattern
  <br><b>tessellation type</b>: rectangular
- <br><b>polyhedra</b>: great dodecahemicosacron, great dodecahemidodecacron, hexahemioctacron, small icosihemidodecacron, tetrahemihexacron, star great dodecahemicosacron, star hexahemioctacron, star tetrahemihexacron
+ <br><b>polyhedra</b>: great dodecahemicosacron, great dodecahemidodecacron, hexahemioctacron, small icosihemidodecacron, tetrahemihexacron, star great dodecahemicosacron, star hexahemioctacron, star tetrahemihexacron, great icosihemidodecacron
  <br>
 <hr>
 <h4>3. Rio de Janeiro sidewalk</h4>
 <a href="vr/Tessellation3.htm" target="_blank" title="3D model" class="fotoA"><img src="ar/3A.png" class="foto" alt="Rio de Janeiro sidewalk"></a>
  <br><b>description</b>: Rio de Janeiro sidewalk pattern
  <br><b>tessellation type</b>: rectangular
- <br><b>polyhedra</b>: great dodecahemicosacron, great dodecahemidodecacron, hexahemioctacron, small icosihemidodecacron, tetrahemihexacron, star great dodecahemicosacron, star hexahemioctacron, star tetrahemihexacron
+ <br><b>polyhedra</b>: great dodecahemicosacron, great dodecahemidodecacron, hexahemioctacron, small icosihemidodecacron, tetrahemihexacron, star great dodecahemicosacron, star hexahemioctacron, star tetrahemihexacron, great icosihemidodecacron
  <br>
 <hr>
 <h4>4. Flower of life</h4>
 <a href="vr/Tessellation4.htm" target="_blank" title="3D model" class="fotoA"><img src="ar/4A.png" class="foto" alt="Flower of life"></a>
  <br><b>description</b>: flower of life pattern
  <br><b>tessellation type</b>: rectangular
- <br><b>polyhedra</b>: great dodecahemicosacron, great dodecahemidodecacron, hexahemioctacron, small icosihemidodecacron, tetrahemihexacron, star great dodecahemicosacron, star hexahemioctacron, star tetrahemihexacron
+ <br><b>polyhedra</b>: great dodecahemicosacron, great dodecahemidodecacron, hexahemioctacron, small icosihemidodecacron, tetrahemihexacron, star great dodecahemicosacron, star hexahemioctacron, star tetrahemihexacron, great icosihemidodecacron
  <br>
 <hr>
 <h4>5. Curitiba sidewalk</h4>
 <a href="vr/Tessellation5.htm" target="_blank" title="3D model" class="fotoA"><img src="ar/5A.png" class="foto" alt="Curitiba sidewalk"></a>
  <br><b>description</b>: Curitiba sidewalk pattern
  <br><b>tessellation type</b>: rectangular
- <br><b>polyhedra</b>: great dodecahemicosacron, great dodecahemidodecacron, hexahemioctacron, small icosihemidodecacron, tetrahemihexacron, star great dodecahemicosacron, star hexahemioctacron, star tetrahemihexacron
+ <br><b>polyhedra</b>: great dodecahemicosacron, great dodecahemidodecacron, hexahemioctacron, small icosihemidodecacron, tetrahemihexacron, star great dodecahemicosacron, star hexahemioctacron, star tetrahemihexacron, great icosihemidodecacron
  <br>
 <hr>
 <h4>6. Araucarias</h4>
 <a href="vr/Tessellation6.htm" target="_blank" title="3D model" class="fotoA"><img src="ar/6A.png" class="foto" alt="Araucarias"></a>
  <br><b>description</b>: Araucarias pattern
  <br><b>tessellation type</b>: rectangular
- <br><b>polyhedra</b>: great dodecahemicosacron, great dodecahemidodecacron, hexahemioctacron, small icosihemidodecacron, tetrahemihexacron, star great dodecahemicosacron, star hexahemioctacron, star tetrahemihexacron
+ <br><b>polyhedra</b>: great dodecahemicosacron, great dodecahemidodecacron, hexahemioctacron, small icosihemidodecacron, tetrahemihexacron, star great dodecahemicosacron, star hexahemioctacron, star tetrahemihexacron, great icosihemidodecacron
  <br>
 <hr>
 <h4>7. Menger cross of Jerusalem</h4>
 <a href="vr/Tessellation7.htm" target="_blank" title="3D model" class="fotoA"><img src="ar/7A.png" class="foto" alt="Menger cross of Jerusalem"></a>
  <br><b>description</b>: Menger cross of Jerusalem pattern
  <br><b>tessellation type</b>: rectangular
- <br><b>polyhedra</b>: great dodecahemicosacron, great dodecahemidodecacron, hexahemioctacron, small icosihemidodecacron, tetrahemihexacron, star great dodecahemicosacron, star hexahemioctacron, star tetrahemihexacron
+ <br><b>polyhedra</b>: great dodecahemicosacron, great dodecahemidodecacron, hexahemioctacron, small icosihemidodecacron, tetrahemihexacron, star great dodecahemicosacron, star hexahemioctacron, star tetrahemihexacron, great icosihemidodecacron
  <br>
 <hr>
 <h4>8. Fractal tree</h4>
 <a href="vr/Tessellation8.htm" target="_blank" title="3D model" class="fotoA"><img src="ar/8A.png" class="foto" alt="Fractal tree"></a>
  <br><b>description</b>: Fractal tree pattern
  <br><b>tessellation type</b>: rectangular
- <br><b>polyhedra</b>: great dodecahemicosacron, great dodecahemidodecacron, hexahemioctacron, small icosihemidodecacron, tetrahemihexacron, star great dodecahemicosacron, star hexahemioctacron, star tetrahemihexacron
+ <br><b>polyhedra</b>: great dodecahemicosacron, great dodecahemidodecacron, hexahemioctacron, small icosihemidodecacron, tetrahemihexacron, star great dodecahemicosacron, star hexahemioctacron, star tetrahemihexacron, great icosihemidodecacron
  <br>
 <hr>
 <h4>9. Menger sponge</h4>
 <a href="vr/Tessellation9.htm" target="_blank" title="3D model" class="fotoA"><img src="ar/9A.png" class="foto" alt="Menger sponge"></a>
  <br><b>description</b>: Menger sponge pattern
  <br><b>tessellation type</b>: rectangular
- <br><b>polyhedra</b>: great dodecahemicosacron, great dodecahemidodecacron, hexahemioctacron, small icosihemidodecacron, tetrahemihexacron, star great dodecahemicosacron, star hexahemioctacron, star tetrahemihexacron
+ <br><b>polyhedra</b>: great dodecahemicosacron, great dodecahemidodecacron, hexahemioctacron, small icosihemidodecacron, tetrahemihexacron, star great dodecahemicosacron, star hexahemioctacron, star tetrahemihexacron, great icosihemidodecacron
  <br>
 <hr>
 <h4>10. Menger sponge</h4>
 <a href="vr/Tessellation10.htm" target="_blank" title="3D model" class="fotoA"><img src="ar/10A.png" class="foto" alt="Menger sponge"></a>
  <br><b>description</b>: Menger sponge pattern
  <br><b>tessellation type</b>: rectangular
- <br><b>polyhedra</b>: great dodecahemicosacron, great dodecahemidodecacron, hexahemioctacron, small icosihemidodecacron, tetrahemihexacron, star great dodecahemicosacron, star hexahemioctacron, star tetrahemihexacron
+ <br><b>polyhedra</b>: great dodecahemicosacron, great dodecahemidodecacron, hexahemioctacron, small icosihemidodecacron, tetrahemihexacron, star great dodecahemicosacron, star hexahemioctacron, star tetrahemihexacron, great icosihemidodecacron
  <br>
 <hr>
 <p class="topop"><a href="#p1" class="topo">back to top</a></p>
@@ -117,70 +117,70 @@ The figures or works that are chosen as tesserae cover or pave the plane or a su
 <a href="vr/Tessellation11.htm" target="_blank" title="3D model" class="fotoA"><img src="ar/11A.png" class="foto" alt="Menger cross of Jerusalem"></a>
  <br><b>description</b>: Menger cross of Jerusalem pattern
  <br><b>tessellation type</b>: rectangular
- <br><b>polyhedra</b>: great dodecahemicosacron, great dodecahemidodecacron, hexahemioctacron, small icosihemidodecacron, tetrahemihexacron, star great dodecahemicosacron, star hexahemioctacron, star tetrahemihexacron
+ <br><b>polyhedra</b>: great dodecahemicosacron, great dodecahemidodecacron, hexahemioctacron, small icosihemidodecacron, tetrahemihexacron, star great dodecahemicosacron, star hexahemioctacron, star tetrahemihexacron, great icosihemidodecacron
  <br>
 <hr>
 <h4>12. Menger cross of Jerusalem</h4>
 <a href="vr/Tessellation12.htm" target="_blank" title="3D model" class="fotoA"><img src="ar/12A.png" class="foto" alt="Menger cross of Jerusalem"></a>
  <br><b>description</b>: Menger cross of Jerusalem pattern
  <br><b>tessellation type</b>: rectangular
- <br><b>polyhedra</b>: great dodecahemicosacron, great dodecahemidodecacron, hexahemioctacron, small icosihemidodecacron, tetrahemihexacron, star great dodecahemicosacron, star hexahemioctacron, star tetrahemihexacron
+ <br><b>polyhedra</b>: great dodecahemicosacron, great dodecahemidodecacron, hexahemioctacron, small icosihemidodecacron, tetrahemihexacron, star great dodecahemicosacron, star hexahemioctacron, star tetrahemihexacron, great icosihemidodecacron
  <br>
 <hr>
 <h4>13. Tree of life</h4>
 <a href="vr/Tessellation16.htm" target="_blank" title="3D model" class="fotoA"><img src="ar/13A.png" class="foto" alt="Tree of life"></a>
  <br><b>description</b>: tree of life pattern
  <br><b>tessellation type</b>: rectangular
- <br><b>polyhedra</b>: great dodecahemicosacron, great dodecahemidodecacron, hexahemioctacron, small icosihemidodecacron, tetrahemihexacron, star great dodecahemicosacron, star hexahemioctacron, star tetrahemihexacron
+ <br><b>polyhedra</b>: great dodecahemicosacron, great dodecahemidodecacron, hexahemioctacron, small icosihemidodecacron, tetrahemihexacron, star great dodecahemicosacron, star hexahemioctacron, star tetrahemihexacron, great icosihemidodecacron
  <br>
 <hr>
 <h4>14. Intertwined curve</h4>
 <a href="vr/Tessellation13.htm" target="_blank" title="3D model" class="fotoA"><img src="ar/14A.png" class="foto" alt="Intertwined curve"></a>
  <br><b>description</b>: intertwined curve pattern
  <br><b>tessellation type</b>: rectangular
- <br><b>polyhedra</b>: great dodecahemicosacron, great dodecahemidodecacron, hexahemioctacron, small icosihemidodecacron, tetrahemihexacron, star great dodecahemicosacron, star hexahemioctacron, star tetrahemihexacron
+ <br><b>polyhedra</b>: great dodecahemicosacron, great dodecahemidodecacron, hexahemioctacron, small icosihemidodecacron, tetrahemihexacron, star great dodecahemicosacron, star hexahemioctacron, star tetrahemihexacron, great icosihemidodecacron
  <br>
 <hr>
 <h4>15. Intertwined curve</h4>
 <a href="vr/Tessellation14.htm" target="_blank" title="3D model" class="fotoA"><img src="ar/15A.png" class="foto" alt="Intertwined curve"></a>
  <br><b>description</b>: intertwined curve pattern
  <br><b>tessellation type</b>: rectangular
- <br><b>polyhedra</b>: great dodecahemicosacron, great dodecahemidodecacron, hexahemioctacron, small icosihemidodecacron, tetrahemihexacron, star great dodecahemicosacron, star hexahemioctacron, star tetrahemihexacron
+ <br><b>polyhedra</b>: great dodecahemicosacron, great dodecahemidodecacron, hexahemioctacron, small icosihemidodecacron, tetrahemihexacron, star great dodecahemicosacron, star hexahemioctacron, star tetrahemihexacron, great icosihemidodecacron
  <br>
 <hr>
 <h4>16. Lemniscata</h4>
 <a href="vr/Tessellation15.htm" target="_blank" title="3D model" class="fotoA"><img src="ar/16A.png" class="foto" alt="lemniscata"></a>
  <br><b>description</b>: lemniscata pattern
  <br><b>tessellation type</b>: rectangular
- <br><b>polyhedra</b>: great dodecahemicosacron, great dodecahemidodecacron, hexahemioctacron, small icosihemidodecacron, tetrahemihexacron, star great dodecahemicosacron, star hexahemioctacron, star tetrahemihexacron
+ <br><b>polyhedra</b>: great dodecahemicosacron, great dodecahemidodecacron, hexahemioctacron, small icosihemidodecacron, tetrahemihexacron, star great dodecahemicosacron, star hexahemioctacron, star tetrahemihexacron, great icosihemidodecacron
  <br>
 <hr>
 <h4>17. Intertwined curve of three leaves</h4>
 <a href="vr/Tessellation17.htm" target="_blank" title="3D model" class="fotoA"><img src="ar/17A.png" class="foto" alt="Intertwined curve of three leaves"></a>
  <br><b>description</b>: intertwined curve of three leaves pattern
  <br><b>tessellation type</b>: rectangular
- <br><b>polyhedra</b>: great dodecahemicosacron, great dodecahemidodecacron, hexahemioctacron, small icosihemidodecacron, tetrahemihexacron, star great dodecahemicosacron, star hexahemioctacron, star tetrahemihexacron
+ <br><b>polyhedra</b>: great dodecahemicosacron, great dodecahemidodecacron, hexahemioctacron, small icosihemidodecacron, tetrahemihexacron, star great dodecahemicosacron, star hexahemioctacron, star tetrahemihexacron, great icosihemidodecacron
  <br>
 <hr>
 <h4>18. Four-leaf clover</h4>
 <a href="vr/Tessellation18.htm" target="_blank" title="3D model" class="fotoA"><img src="ar/18A.png" class="foto" alt="Four-leaf clover"></a>
  <br><b>description</b>: four-leaf clover pattern
  <br><b>tessellation type</b>: rectangular
- <br><b>polyhedra</b>: great dodecahemicosacron, great dodecahemidodecacron, hexahemioctacron, small icosihemidodecacron, tetrahemihexacron, star great dodecahemicosacron, star hexahemioctacron, star tetrahemihexacron
+ <br><b>polyhedra</b>: great dodecahemicosacron, great dodecahemidodecacron, hexahemioctacron, small icosihemidodecacron, tetrahemihexacron, star great dodecahemicosacron, star hexahemioctacron, star tetrahemihexacron, great icosihemidodecacron
  <br>
 <hr>
 <h4>19. Rosacea</h4>
 <a href="vr/Tessellation19.htm" target="_blank" title="3D model" class="fotoA"><img src="ar/19A.png" class="foto" alt="Rosacea"></a>
  <br><b>description</b>: rosacea pattern
  <br><b>tessellation type</b>: rectangular
- <br><b>polyhedra</b>: great dodecahemicosacron, great dodecahemidodecacron, hexahemioctacron, small icosihemidodecacron, tetrahemihexacron, star great dodecahemicosacron, star hexahemioctacron, star tetrahemihexacron
+ <br><b>polyhedra</b>: great dodecahemicosacron, great dodecahemidodecacron, hexahemioctacron, small icosihemidodecacron, tetrahemihexacron, star great dodecahemicosacron, star hexahemioctacron, star tetrahemihexacron, great icosihemidodecacron
  <br>
 <hr>
 <h4>20. Butterfly</h4>
 <a href="vr/Tessellation20.htm" target="_blank" title="3D model" class="fotoA"><img src="ar/20A.png" class="foto" alt="Butterfly"></a>
  <br><b>description</b>: butterfly pattern
  <br><b>tessellation type</b>: rectangular
- <br><b>polyhedra</b>: great dodecahemicosacron, great dodecahemidodecacron, hexahemioctacron, small icosihemidodecacron, tetrahemihexacron, star great dodecahemicosacron, star hexahemioctacron, star tetrahemihexacron
+ <br><b>polyhedra</b>: great dodecahemicosacron, great dodecahemidodecacron, hexahemioctacron, small icosihemidodecacron, tetrahemihexacron, star great dodecahemicosacron, star hexahemioctacron, star tetrahemihexacron, great icosihemidodecacron
  <br>
 <hr>
 <p class="topop"><a href="#p1" class="topo">back to top</a></p>
@@ -188,70 +188,70 @@ The figures or works that are chosen as tesserae cover or pave the plane or a su
 <a href="vr/Tessellation21.htm" target="_blank" title="3D model" class="fotoA"><img src="ar/21A.png" class="foto" alt="Butterfly"></a>
  <br><b>description</b>: butterfly pattern
  <br><b>tessellation type</b>: rectangular
- <br><b>polyhedra</b>: great dodecahemicosacron, great dodecahemidodecacron, hexahemioctacron, small icosihemidodecacron, tetrahemihexacron, star great dodecahemicosacron, star hexahemioctacron, star tetrahemihexacron
+ <br><b>polyhedra</b>: great dodecahemicosacron, great dodecahemidodecacron, hexahemioctacron, small icosihemidodecacron, tetrahemihexacron, star great dodecahemicosacron, star hexahemioctacron, star tetrahemihexacron, great icosihemidodecacron
  <br>
 <hr>
 <h4>22. Elephant</h4>
 <a href="vr/Tessellation22.htm" target="_blank" title="3D model" class="fotoA"><img src="ar/22A.png" class="foto" alt="Elephant"></a>
  <br><b>description</b>: Dorota Pankowska's elephant pattern
  <br><b>tessellation type</b>: rectangular
- <br><b>polyhedra</b>: great dodecahemicosacron, great dodecahemidodecacron, hexahemioctacron, small icosihemidodecacron, tetrahemihexacron, star great dodecahemicosacron, star hexahemioctacron, star tetrahemihexacron
+ <br><b>polyhedra</b>: great dodecahemicosacron, great dodecahemidodecacron, hexahemioctacron, small icosihemidodecacron, tetrahemihexacron, star great dodecahemicosacron, star hexahemioctacron, star tetrahemihexacron, great icosihemidodecacron
  <br>
 <hr>
 <h4>23. Whale</h4>
 <a href="vr/Tessellation23.htm" target="_blank" title="3D model" class="fotoA"><img src="ar/23A.png" class="foto" alt="Whale"></a>
  <br><b>description</b>: Dorota Pankowska's whale pattern
  <br><b>tessellation type</b>: rectangular
- <br><b>polyhedra</b>: great dodecahemicosacron, great dodecahemidodecacron, hexahemioctacron, small icosihemidodecacron, tetrahemihexacron, star great dodecahemicosacron, star hexahemioctacron, star tetrahemihexacron
+ <br><b>polyhedra</b>: great dodecahemicosacron, great dodecahemidodecacron, hexahemioctacron, small icosihemidodecacron, tetrahemihexacron, star great dodecahemicosacron, star hexahemioctacron, star tetrahemihexacron, great icosihemidodecacron
  <br>
 <hr>
 <h4>24. Frog</h4>
 <a href="vr/Tessellation24.htm" target="_blank" title="3D model" class="fotoA"><img src="ar/24A.png" class="foto" alt="Frog"></a>
  <br><b>description</b>: Dorota Pankowska's frog pattern
  <br><b>tessellation type</b>: rectangular
- <br><b>polyhedra</b>: great dodecahemicosacron, great dodecahemidodecacron, hexahemioctacron, small icosihemidodecacron, tetrahemihexacron, star great dodecahemicosacron, star hexahemioctacron, star tetrahemihexacron
+ <br><b>polyhedra</b>: great dodecahemicosacron, great dodecahemidodecacron, hexahemioctacron, small icosihemidodecacron, tetrahemihexacron, star great dodecahemicosacron, star hexahemioctacron, star tetrahemihexacron, great icosihemidodecacron
  <br>
 <hr>
 <h4>25. Monkey</h4>
 <a href="vr/Tessellation25.htm" target="_blank" title="3D model" class="fotoA"><img src="ar/25A.png" class="foto" alt="Monkey"></a>
  <br><b>description</b>: Dorota Pankowska's monkey pattern
  <br><b>tessellation type</b>: rectangular
- <br><b>polyhedra</b>: great dodecahemicosacron, great dodecahemidodecacron, hexahemioctacron, small icosihemidodecacron, tetrahemihexacron, star great dodecahemicosacron, star hexahemioctacron, star tetrahemihexacron
+ <br><b>polyhedra</b>: great dodecahemicosacron, great dodecahemidodecacron, hexahemioctacron, small icosihemidodecacron, tetrahemihexacron, star great dodecahemicosacron, star hexahemioctacron, star tetrahemihexacron, great icosihemidodecacron
  <br>
 <hr>
 <h4>26. Owl</h4>
 <a href="vr/Tessellation26.htm" target="_blank" title="3D model" class="fotoA"><img src="ar/26A.png" class="foto" alt="Owl"></a>
  <br><b>description</b>: Dorota Pankowska's owl pattern
  <br><b>tessellation type</b>: rectangular
- <br><b>polyhedra</b>: great dodecahemicosacron, great dodecahemidodecacron, hexahemioctacron, small icosihemidodecacron, tetrahemihexacron, star great dodecahemicosacron, star hexahemioctacron, star tetrahemihexacron
+ <br><b>polyhedra</b>: great dodecahemicosacron, great dodecahemidodecacron, hexahemioctacron, small icosihemidodecacron, tetrahemihexacron, star great dodecahemicosacron, star hexahemioctacron, star tetrahemihexacron, great icosihemidodecacron
  <br>
 <hr>
 <h4>27. Toucan</h4>
 <a href="vr/Tessellation27.htm" target="_blank" title="3D model" class="fotoA"><img src="ar/27A.png" class="foto" alt="Toucan"></a>
  <br><b>description</b>: Dorota Pankowska's toucan pattern
  <br><b>tessellation type</b>: rectangular
- <br><b>polyhedra</b>: great dodecahemicosacron, great dodecahemidodecacron, hexahemioctacron, small icosihemidodecacron, tetrahemihexacron, star great dodecahemicosacron, star hexahemioctacron, star tetrahemihexacron
+ <br><b>polyhedra</b>: great dodecahemicosacron, great dodecahemidodecacron, hexahemioctacron, small icosihemidodecacron, tetrahemihexacron, star great dodecahemicosacron, star hexahemioctacron, star tetrahemihexacron, great icosihemidodecacron
  <br>
 <hr>
 <h4>28. Giraffe</h4>
 <a href="vr/Tessellation28.htm" target="_blank" title="3D model" class="fotoA"><img src="ar/28A.png" class="foto" alt="Giraffe"></a>
  <br><b>description</b>: Dorota Pankowska's giraffe pattern
  <br><b>tessellation type</b>: rectangular
- <br><b>polyhedra</b>: great dodecahemicosacron, great dodecahemidodecacron, hexahemioctacron, small icosihemidodecacron, tetrahemihexacron, star great dodecahemicosacron, star hexahemioctacron, star tetrahemihexacron
+ <br><b>polyhedra</b>: great dodecahemicosacron, great dodecahemidodecacron, hexahemioctacron, small icosihemidodecacron, tetrahemihexacron, star great dodecahemicosacron, star hexahemioctacron, star tetrahemihexacron, great icosihemidodecacron
  <br>
 <hr>
 <h4>29. Mouse</h4>
 <a href="vr/Tessellation29.htm" target="_blank" title="3D model" class="fotoA"><img src="ar/29A.png" class="foto" alt="Mouse"></a>
  <br><b>description</b>: Dorota Pankowska's mouse pattern
  <br><b>tessellation type</b>: rectangular
- <br><b>polyhedra</b>: great dodecahemicosacron, great dodecahemidodecacron, hexahemioctacron, small icosihemidodecacron, tetrahemihexacron, star great dodecahemicosacron, star hexahemioctacron, star tetrahemihexacron
+ <br><b>polyhedra</b>: great dodecahemicosacron, great dodecahemidodecacron, hexahemioctacron, small icosihemidodecacron, tetrahemihexacron, star great dodecahemicosacron, star hexahemioctacron, star tetrahemihexacron, great icosihemidodecacron
  <br>
 <hr>
 <h4>30. Dog</h4>
 <a href="vr/Tessellation30.htm" target="_blank" title="3D model" class="fotoA"><img src="ar/30A.png" class="foto" alt="Dog"></a>
  <br><b>description</b>: Dorota Pankowska's dog pattern
  <br><b>tessellation type</b>: rectangular
- <br><b>polyhedra</b>: great dodecahemicosacron, great dodecahemidodecacron, hexahemioctacron, small icosihemidodecacron, tetrahemihexacron, star great dodecahemicosacron, star hexahemioctacron, star tetrahemihexacron
+ <br><b>polyhedra</b>: great dodecahemicosacron, great dodecahemidodecacron, hexahemioctacron, small icosihemidodecacron, tetrahemihexacron, star great dodecahemicosacron, star hexahemioctacron, star tetrahemihexacron, great icosihemidodecacron
  <br>
 <hr>
 <p class="topop"><a href="#p1" class="topo">back to top</a></p>
@@ -259,28 +259,28 @@ The figures or works that are chosen as tesserae cover or pave the plane or a su
 <a href="vr/Tessellation31.htm" target="_blank" title="3D model" class="fotoA"><img src="ar/31A.png" class="foto" alt="Cat"></a>
  <br><b>description</b>: Dorota Pankowska's cat pattern
  <br><b>tessellation type</b>: rectangular
- <br><b>polyhedra</b>: great dodecahemicosacron, great dodecahemidodecacron, hexahemioctacron, small icosihemidodecacron, tetrahemihexacron, star great dodecahemicosacron, star hexahemioctacron, star tetrahemihexacron
+ <br><b>polyhedra</b>: great dodecahemicosacron, great dodecahemidodecacron, hexahemioctacron, small icosihemidodecacron, tetrahemihexacron, star great dodecahemicosacron, star hexahemioctacron, star tetrahemihexacron, great icosihemidodecacron
  <br>
 <hr>
 <h4>32. Fox</h4>
 <a href="vr/Tessellation32.htm" target="_blank" title="3D model" class="fotoA"><img src="ar/32A.png" class="foto" alt="Fox"></a>
  <br><b>description</b>: Dorota Pankowska's fox pattern
  <br><b>tessellation type</b>: rectangular
- <br><b>polyhedra</b>: great dodecahemicosacron, great dodecahemidodecacron, hexahemioctacron, small icosihemidodecacron, tetrahemihexacron, star great dodecahemicosacron, star hexahemioctacron, star tetrahemihexacron
+ <br><b>polyhedra</b>: great dodecahemicosacron, great dodecahemidodecacron, hexahemioctacron, small icosihemidodecacron, tetrahemihexacron, star great dodecahemicosacron, star hexahemioctacron, star tetrahemihexacron, great icosihemidodecacron
  <br>
 <hr>
 <h4>33. Walrus</h4>
 <a href="vr/Tessellation33.htm" target="_blank" title="3D model" class="fotoA"><img src="ar/33A.png" class="foto" alt="Walrus"></a>
  <br><b>description</b>: Dorota Pankowska's walrus pattern
  <br><b>tessellation type</b>: rectangular
- <br><b>polyhedra</b>: great dodecahemicosacron, great dodecahemidodecacron, hexahemioctacron, small icosihemidodecacron, tetrahemihexacron, star great dodecahemicosacron, star hexahemioctacron, star tetrahemihexacron
+ <br><b>polyhedra</b>: great dodecahemicosacron, great dodecahemidodecacron, hexahemioctacron, small icosihemidodecacron, tetrahemihexacron, star great dodecahemicosacron, star hexahemioctacron, star tetrahemihexacron, great icosihemidodecacron
  <br>
 <hr>
 <h4>34. Rabbit</h4>
 <a href="vr/Tessellation34.htm" target="_blank" title="3D model" class="fotoA"><img src="ar/34A.png" class="foto" alt="rabbit"></a>
  <br><b>description</b>: Dorota Pankowska's rabbit pattern
  <br><b>tessellation type</b>: rectangular
- <br><b>polyhedra</b>: great dodecahemicosacron, great dodecahemidodecacron, hexahemioctacron, small icosihemidodecacron, tetrahemihexacron, star great dodecahemicosacron, star hexahemioctacron, star tetrahemihexacron
+ <br><b>polyhedra</b>: great dodecahemicosacron, great dodecahemidodecacron, hexahemioctacron, small icosihemidodecacron, tetrahemihexacron, star great dodecahemicosacron, star hexahemioctacron, star tetrahemihexacron, great icosihemidodecacron
  <br>
 <hr>
 <p class="topop"><a href="#p1" class="topo">back to top</a></p>
