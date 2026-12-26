@@ -19,7 +19,7 @@
 	"nodes":[
 		{
 			"mesh":0,
-			"name":"GreatIcosihemidodecacron3",
+			"name":"GreatIcosihemidodecacron3_uv_corrigido",
 			"rotation":[
 				0.7071068286895752,
 				0,
@@ -58,7 +58,7 @@
 	],
 	"meshes":[
 		{
-			"name":"GreatIcosihemidodecacron3.002",
+			"name":"GreatIcosihemidodecacron3_uv_corrigido.002",
 			"primitives":[
 				{
 					"attributes":{
@@ -82,7 +82,7 @@
 		{
 			"mimeType":"image/jpeg",
 			"name":"tech-inspired-tree-with-geometric-polygon-leaves-for-modern-digital-concepts-vector",
-			"uri":"g109a.png"
+			"uri":"g109.png"
 		}
 	],
 	"accessors":[
